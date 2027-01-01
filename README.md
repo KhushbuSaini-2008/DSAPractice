@@ -21,6 +21,7 @@
 | [0198-house-robber](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0213-house-robber-ii) |
+| [0229-majority-element-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0300-longest-increasing-subsequence) |
@@ -110,6 +111,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0202-happy-number) |
+| [0229-majority-element-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -122,6 +124,7 @@
 | [0047-permutations-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0229-majority-element-ii) |
 | [0912-sort-an-array](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0912-sort-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -153,6 +156,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0229-majority-element-ii) |
 | [0912-sort-an-array](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0912-sort-an-array) |
 ## Algorithm X
 |  |
@@ -372,4 +376,5 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
