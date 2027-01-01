@@ -347,6 +347,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0300-longest-increasing-subsequence) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Prefix Sum
@@ -379,4 +380,8 @@
 | ------- |
 | [0169-majority-element](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
