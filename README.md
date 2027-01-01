@@ -15,6 +15,7 @@
 | [0088-merge-sorted-array](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0088-merge-sorted-array) |
 | [0134-gas-station](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0189-rotate-array) |
@@ -324,6 +325,7 @@
 | [0022-generate-parentheses](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0070-climbing-stairs) |
+| [0152-maximum-product-subarray](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0300-longest-increasing-subsequence) |
