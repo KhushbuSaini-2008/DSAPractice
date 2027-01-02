@@ -116,6 +116,7 @@
 | [0229-majority-element-ii](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/1796-second-largest-digit-in-a-string) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/3731-find-missing-elements) |
@@ -195,6 +196,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/1796-second-largest-digit-in-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/KhushbuSaini-2008/DSAPractice/tree/master/3498-reverse-degree-of-a-string) |
 ## Bracket Sequences
 |  |
